@@ -1,0 +1,18 @@
+node_modules/
+dist/
+data/
+repository/
+staging/
+.secrets/
+.runtime/
+backups/
+artifacts/
+*.log
+.env
+
+.lixeira/
+
+# Pacotes de firmware nunca entram no Git
+FIRMWARE/
+*.bin
+*.hex
